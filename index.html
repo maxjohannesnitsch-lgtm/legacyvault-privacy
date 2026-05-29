@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LegacyVault – Datenschutzerklärung</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0A0B0F; color: #E8E9ED; line-height: 1.7; }
+    .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+    .logo { font-size: 28px; font-weight: 700; color: #6C63FF; margin-bottom: 8px; }
+    .tagline { color: #888; margin-bottom: 48px; font-size: 15px; }
+    h1 { font-size: 26px; font-weight: 700; margin-bottom: 32px; color: #fff; }
+    h2 { font-size: 17px; font-weight: 600; color: #6C63FF; margin: 32px 0 12px; }
+    p { color: #B0B3C1; margin-bottom: 12px; font-size: 15px; }
+    a { color: #6C63FF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge { display: inline-block; background: #1a1b2e; border: 1px solid #2a2b3d; border-radius: 8px; padding: 12px 20px; margin: 24px 0; font-size: 14px; color: #888; }
+    footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid #1e1f2e; color: #555; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">🔐 LegacyVault</div>
+    <div class="tagline">Dein digitales Erbe. Sicher. Verschlüsselt. Bereit.</div>
+
+    <h1>Datenschutzerklärung</h1>
+
+    <div class="badge">Stand: Mai 2026 · App-Version 1.0.0</div>
+
+    <h2>§ 1 Verantwortlicher</h2>
+    <p>Felix Krekel, handelnd unter FördeApps<br>
+    Niemannsweg 123a, 24105 Kiel, Deutschland<br>
+    E-Mail: <a href="mailto:info.foerdeapps@web.de">info.foerdeapps@web.de</a></p>
+
+    <h2>§ 2 Grundprinzip: Zero-Knowledge-Architektur</h2>
+    <p>LegacyVault wurde nach dem Prinzip entwickelt, dass deine Daten ausschließlich dir gehören. Alle Inhalte des Tresors werden ausschließlich lokal auf deinem Gerät mit AES-256 verschlüsselt. Weder FördeApps noch Dritte haben Zugang zu deinen verschlüsselten Daten.</p>
+
+    <h2>§ 3 Erhobene Daten</h2>
+    <p><strong>Lokal gespeichert (verlässt das Gerät nie unverschlüsselt):</strong> Alle Tresorinhalte (Passwörter, Dokumente, Notizen, etc.) werden ausschließlich verschlüsselt auf dem Gerät gespeichert.</p>
+    <p><strong>Firebase (optional, nur bei aktivierter Sync-Funktion):</strong> Verschlüsselte Tresor-Snapshots können zur Weitergabe an Vertrauenspersonen temporär in Firebase Cloud Firestore gespeichert werden. Diese Daten sind ohne den persönlichen Schlüssel des Nutzers nicht lesbar.</p>
+    <p><strong>Push-Benachrichtigungen:</strong> Für Check-in-Erinnerungen und Benachrichtigungen an Vertrauenspersonen wird der Expo Push Token verwendet. Dieser wird nicht dauerhaft gespeichert.</p>
+    <p><strong>Käufe:</strong> In-App-Käufe werden ausschließlich über Google Play abgewickelt. FördeApps erhält keine Zahlungsinformationen.</p>
+
+    <h2>§ 4 Weitergabe an Dritte</h2>
+    <p>Eine Weitergabe deiner Daten an Dritte findet nicht statt, mit Ausnahme der für den Betrieb erforderlichen Dienste:</p>
+    <p>• Google LLC (Firebase, Google Play) – Rechenzentren in der EU/USA, Standardvertragsklauseln<br>
+    • Expo (Push-Benachrichtigungen) – Verarbeitung ausschließlich für die Zustellung</p>
+
+    <h2>§ 5 Deine Rechte</h2>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten. Da Tresorinhalte ausschließlich lokal gespeichert werden, kannst du diese jederzeit durch Deinstallation der App löschen.</p>
+    <p>Anfragen richte an: <a href="mailto:info.foerdeapps@web.de">info.foerdeapps@web.de</a></p>
+    <p>Du hast außerdem das Recht, dich bei der zuständigen Aufsichtsbehörde zu beschweren:<br>
+    Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD), Kiel.</p>
+
+    <h2>§ 6 Datensicherheit</h2>
+    <p>Alle Tresorinhalte werden mit AES-256 verschlüsselt. Das Master-Passwort verlässt das Gerät niemals. Bei Verlust des Master-Passworts ist eine Wiederherstellung technisch ausgeschlossen.</p>
+
+    <footer>
+      <p>© 2026 FördeApps · Felix Krekel · Kiel, Deutschland</p>
+      <p style="margin-top:8px"><a href="mailto:info.foerdeapps@web.de">info.foerdeapps@web.de</a></p>
+    </footer>
+  </div>
+</body>
+</html>
